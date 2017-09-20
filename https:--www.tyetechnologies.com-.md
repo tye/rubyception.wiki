@@ -1,4 +1,4 @@
-### Security
+ Security
 
 In a production application you'll likely want to protect access to this information. You can use the constraints feature of routing to accomplish this:
 
